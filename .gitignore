@@ -1,0 +1,16 @@
+# 排除编译产物
+[Bb]in/
+[Oo]bj/
+
+# 排除 VS 配置文件
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 排除词典数据文件（体积太大且是个人的）
+*.idx
+*.dict
+*.ifo
+*.dz
